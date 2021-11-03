@@ -2,7 +2,22 @@
 
 # Logging in to VM
 
+This work is all done under a central user account `earagc`
+
+Either add your ssh key or log on via password:
+
+`ssh -o PreferredAuthentications=password -o PubkeyAuthentication=no -A earagc@env-lnx-cemac01.leeds.ac.uk`
+
+The above command forces password login but still forwards your keys so you can use github etc
+
 # WebServer
+
+Production app is found here: `/var/www/AgroClimatic-Monitor` using this python environment: `/var/wwwagro-python` the app here will appear
+[agclimatebr.leeds.ac.uk](agclimatebr.leeds.ac.uk)
+
+Development app is found here `/var/www/dev-AgroClimatic-Monitor` using this python environment `/var/wwwdev-agro-python`
+
+Please test in the dev app before pushing changes to production/
 
 # Storage
 
