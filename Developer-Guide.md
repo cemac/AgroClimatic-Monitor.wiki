@@ -12,10 +12,24 @@ The above command forces password login but still forwards your keys so you can 
 
 # WebServer
 
-Production app is found here: `/var/www/AgroClimatic-Monitor` using this python environment: `/var/wwwagro-python` the app here will appear
+Production app is found here: `/var/www/AgroClimatic-Monitor` using this python environment: `/var/www/agro-python` the app here will appear
 [agclimatebr.leeds.ac.uk](agclimatebr.leeds.ac.uk)
 
-Development app is found here `/var/www/dev-AgroClimatic-Monitor` using this python environment `/var/wwwdev-agro-python`
+
+Development app is found here `/var/www/dev-AgroClimatic-Monitor` using this python environment `/var/www/dev-agro-python`
+
+
+To activate the python environments `source /var/www/agro-python/bin/activate` and simply `deactivate`. The enviroments where set up using the following commands
+
+```bash
+cd  /var/www/
+python -m venv agro-python
+source /var/www/agro-python/bin/activate
+cd /var/www/AgroClimatic-Monitor
+pip install -r requirements.txt
+# Do your python coding
+deactivate # deactivates the venv
+```
 
 Please test in the dev app before pushing changes to production/
 
