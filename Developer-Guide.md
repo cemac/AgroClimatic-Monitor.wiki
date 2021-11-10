@@ -10,6 +10,21 @@ Either add your ssh key or log on via password:
 
 The above command forces password login but still forwards your keys so you can use github etc
 
+# Installing python environment
+
+
+## pip
+
+Recomended pip install using system python to create virtual environment
+
+```bash
+/usr/bin/python3 -m venv agro-python
+source agro-python/bin/activate
+pip install -r requirements.txt
+```
+
+**must use system python**
+
 # WebServer
 
 Production app is found here: `/var/www/AgroClimatic-Monitor` using this python environment: `/var/www/agro-python` the app here will appear
