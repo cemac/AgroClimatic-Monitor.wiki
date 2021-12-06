@@ -28,7 +28,7 @@ pip install -r requirements.txt
 # WebServer
 
 Production app is found here: `/var/www/AgroClimatic-Monitor` using this python environment: `/var/www/agro-python` the app here will appear
-[agclimatebr.leeds.ac.uk](agclimatebr.leeds.ac.uk)
+[agclimatebr.leeds.ac.uk](http://agclimatebr.leeds.ac.uk)
 
 
 Development app is found here `/var/www/dev-AgroClimatic-Monitor` using this python environment `/var/www/dev-agro-python`
