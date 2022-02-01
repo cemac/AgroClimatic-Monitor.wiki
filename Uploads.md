@@ -10,17 +10,11 @@ The upload box will only take image files with tiff or png file extensions. In o
 the files fit to the map, they should be reprojected to web (google) mercator: EPSG:3857 or EPSG:4326.
 Newer upload files should overwrite older ones in the website.
 
-The code currently uses the file formats:
+please use the following file name convention:
 
-* IIS3_MM_YYYY.tif
-* RZSM_YYYY_MM.tiff
-* VHI_MM_YYYY.tif
-* spi_01_YYYYMM.tif
-* spi_03_YYYYMM.tif
-* spi_06_YYYYMM.tif
-* spi_23_YYYYMM.tif
+- <index_name>_YYYY_MM.tif (where <index_name> can take: IIS3, RZSM, SPI01, SPI03, SPI06 and SPI12)
 
-**NB the developer suggests picking one format for all indices and making minor alterations preprocessing code**
+
 
 # Allowed Users
 
