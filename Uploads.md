@@ -7,9 +7,20 @@ The Upload Portal currently works from this page with no login
 # Upload file type
 
 The upload box will only take image files with tiff or png file extensions. In order to guarantee
-the files fit to the map, they should be reprojected to web (google) mercator: EPSG:3857.
+the files fit to the map, they should be reprojected to web (google) mercator: EPSG:3857 or EPSG:4326.
 Newer upload files should overwrite older ones in the website.
 
+The code currently uses the file formats:
+
+* IIS3_MM_YYYY.tif
+* RZSM_YYYY_MM.tiff
+* VHI_MM_YYYY.tif
+* spi_01_YYYYMM.tif
+* spi_03_YYYYMM.tif
+* spi_06_YYYYMM.tif
+* spi_23_YYYYMM.tif
+
+**NB the developer suggests picking one format for all indices and making minor alterations preprocessing code**
 
 # Allowed Users
 
